@@ -7996,7 +7996,7 @@ struct retro_core_options_v2 options_ca = {
 #define GENESIS_PLUS_GX_GG_EXTRA_INFO_0_CHS "强制 Game Gear 游戏以 SMS 模式运行，分辨率为 256x192。可能会显示额外内容，但通常会显示一个包含损坏/不需要图像数据的边框。"
 #define GENESIS_PLUS_GX_BLARGG_NTSC_FILTER_LABEL_CHS "Blargg NTSC 滤镜"
 #define GENESIS_PLUS_GX_BLARGG_NTSC_FILTER_INFO_0_CHS "应用视频滤镜以模拟各种 NTSC 电视信号。"
-#define OPTION_VAL_MONOCHROME_CHS "单色"
+#define OPTION_VAL_MONOCHROME_CHS NULL
 #define OPTION_VAL_COMPOSITE_CHS "复合"
 #define OPTION_VAL_SVIDEO_CHS "S-视频"
 #define OPTION_VAL_RGB_CHS NULL
